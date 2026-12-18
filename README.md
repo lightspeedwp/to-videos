@@ -3,8 +3,7 @@
 <h1 align="center">Tour Operator Videos</h1>
 
 <p align="center">
-    <a href="http://gulpjs.com/"><img src="https://img.shields.io/badge/built%20with-gulp.js-green.svg" alt="Built with gulp.js"></a> 
-    <a href="https://travis-ci.org/lightspeeddevelopment/to-videos"><img src="https://travis-ci.org/lightspeeddevelopment/to-videos.svg?branch=master" alt="Build Status"></a>
+    <a href="https://github.com/lightspeedwp/to-videos/actions/workflows/ci.yml"><img src="https://github.com/lightspeedwp/to-videos/actions/workflows/ci.yml/badge.svg?branch=master" alt="CI"></a>
     <a href="https://tour-operator.lsdev.biz/"><img src="https://lsx.lsdev.biz/wp-content/uploads/2019/06/Designed-for-Tour-Operator-plugin-1098ad.png" alt="Tour Operator"></a>
 </p>
 
