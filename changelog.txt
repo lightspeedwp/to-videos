@@ -1,5 +1,13 @@
 ## Change log
 
+### 1.2.2
+* Dev - CI: pinned shivammathur/setup-php to the 2.41.0 commit SHA, so a moved tag cannot change what runs in the workflow.
+* Dev - CI: added PHP 8.5 and PHP 8.6 to the syntax-lint matrix.
+* Dev - CI: dropped the push trigger for the `develop` branch, which has never existed.
+* Dev - Renovate: removed the stale Mergify description from the draft-PR rule (Mergify was removed in 1.2.1).
+* Dev - Node pinned to 26.15.1 (current LTS) and the engines floor raised to >=26. The npm scripts only call WP-CLI, so there is no JS build to break.
+* Dev - README: replaced the dead gulp and Travis CI badges with the GitHub Actions CI badge.
+
 ### 1.2.1
 * Dev - Removed the gulp toolchain. The gulpfile used gulp 3 task syntax against a declared gulp 5, so every invocation aborted at load and this build had not run in years.
 * Dev - This plugin has no asset pipeline; the only gulp tasks were POT, PO and MO generation. Those move to WP-CLI npm scripts (wp i18n make-pot / update-po / make-mo), matching Tour Operator.

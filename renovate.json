@@ -30,7 +30,7 @@
       ]
     },
     {
-      "description": "Mergify auto-merges every renovate[bot] PR without waiting for CI. Draft PRs cannot be merged, so major updates and lock-file refreshes wait for a person to mark them ready for review.",
+      "description": "Major updates and lock-file refreshes open as drafts so a person reviews them before merge.",
       "matchUpdateTypes": [
         "major",
         "lockFileMaintenance"

@@ -1,6 +1,6 @@
 {
   "name": "to-videos",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "description": "Tour Operators add-on for LSX",
   "scripts": {
     "build:pot": "wp i18n make-pot . languages/to-videos.pot",
@@ -23,7 +23,7 @@
   },
   "homepage": "https://github.com/lightspeedwp/to-videos#readme",
   "engines": {
-    "node": ">=24.0.0",
+    "node": ">=26.0.0",
     "npm": ">=11.0.0"
   }
 }
